@@ -1,7 +1,8 @@
-const CACHE_NAME = 'istiqomah-v2';
+const CACHE_NAME = 'istiqomah-v3';
 const ASSETS = [
   '/istiqomah-tracker/',
-  '/istiqomah-tracker/index.html'
+  '/istiqomah-tracker/index.html',
+  '/istiqomah-tracker/icon.png'
 ];
 
 self.addEventListener('install', e => {
