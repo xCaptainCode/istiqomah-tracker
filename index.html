@@ -763,7 +763,7 @@
     function renderDaily() {
       const key = toKey(selectedDate);
       const today = todayKey();
-      const isFuture = selectedDate > new Date(today);
+      const isFuture = key > today;
       const isToday = key === today;
       const dayData = getDay(selectedDate);
       const c = completion(dayData);
@@ -810,7 +810,7 @@
           <div class="date-str">${DAYS[selectedDate.getDay()]}, ${String(selectedDate.getDate()).padStart(2, '0')} ${MONTHS[selectedDate.getMonth()]} ${selectedDate.getFullYear()}</div>
           ${isToday ? '<div class="today-badge">● HARI INI</div>' : ''}
         </div>
-        <button class="nav-btn" ${isFuture ? 'disabled' : ''} onclick="navDate(1)">›</button>
+        <button class="nav-btn" ${isToday || isFuture ? 'disabled' : ''} onclick="navDate(1)">›</button>
       </div>
     </div>
 
